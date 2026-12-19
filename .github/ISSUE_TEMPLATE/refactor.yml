@@ -1,0 +1,59 @@
+name: Refactor / Tech debt
+description: Mejora interna, deuda técnica o refactorización
+title: "[Refactor] "
+labels:
+  - refactor
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema actual
+      description: Explica qué aspecto técnico debería mejorarse.
+      placeholder: Actualmente...
+    validations:
+      required: true
+
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Indica cómo debería quedar después del refactor.
+      placeholder: El objetivo es...
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      placeholder: |
+        Modificar:
+        - ...
+
+        No modificar:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Restricciones técnicas
+      description: Indica comportamientos o contratos que deben mantenerse.
+      placeholder: |
+        - No cambiar contratos públicos
+        - Mantener compatibilidad
+        - No introducir nuevas dependencias
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+        - [ ] Los tests existentes siguen pasando
+    validations:
+      required: true

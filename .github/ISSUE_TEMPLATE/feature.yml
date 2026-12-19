@@ -1,0 +1,84 @@
+name: Feature
+description: Nueva funcionalidad o ampliación de una existente
+title: "[Feature] "
+labels:
+  - feature
+body:
+  - type: textarea
+    id: objective
+    attributes:
+      label: Objetivo
+      description: Describe qué se quiere conseguir y por qué.
+      placeholder: Implementar...
+    validations:
+      required: true
+
+  - type: textarea
+    id: scope
+    attributes:
+      label: Alcance
+      description: Indica qué debe incluir esta tarea y qué queda fuera.
+      placeholder: |
+        Incluye:
+        - ...
+
+        No incluye:
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Comportamiento esperado
+      description: Describe cómo debe comportarse la funcionalidad terminada.
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: technical_notes
+    attributes:
+      label: Notas técnicas
+      description: Arquitectura, endpoints, modelos, restricciones o decisiones relevantes.
+      placeholder: |
+        - Endpoint:
+        - Request/Response:
+        - Persistencia:
+        - Validaciones:
+    validations:
+      required: false
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Criterios de aceptación
+      description: Condiciones comprobables para considerar la tarea terminada.
+      placeholder: |
+        - [ ] ...
+        - [ ] ...
+        - [ ] ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencias
+      description: Issues, PRs o funcionalidades de las que depende esta tarea.
+      placeholder: "#123, #124 o Ninguna"
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: definition
+    attributes:
+      label: Preparación
+      options:
+        - label: El alcance está suficientemente definido para comenzar a trabajar
+          required: true
+        - label: Los criterios de aceptación son verificables
+          required: true
